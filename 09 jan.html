@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Favorite Boy: Ibay 💙</title>
+    <style>
+        :root {
+            --soft-blue: #ade8f4;
+            --ocean-blue: #0077b6;
+            --deep-blue: #023e8a;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e0f2f1 0%, #caf0f8 100%);
+            color: var(--deep-blue);
+            margin: 0;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        /* Floating Hearts Background */
+        .heart {
+            position: fixed;
+            color: rgba(0, 119, 182, 0.2);
+            font-size: 20px;
+            z-index: -1;
+            animation: move 10s linear infinite;
+        }
+        @keyframes move {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        header {
+            padding: 60px 20px;
+            background: var(--ocean-blue);
+            color: white;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+
+        .main-photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 8px solid white;
+            margin-top: -90px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            transition: transform 0.5s;
+        }
+        .main-photo:hover { transform: rotate(5deg) scale(1.1); }
+
+        /* Music Player Styling */
+        .music-card {
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 80%;
+            max-width: 300px;
+            border-radius: 25px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .music-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 3px solid var(--ocean-blue);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0px rgba(0, 119, 182, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(0, 119, 182, 0); }
+            100% { box-shadow: 0 0 0 0px rgba(0, 119, 182, 0); }
+        }
+
+        .nickname-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px;
+        }
+        .tag {
+            background: white;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.85em;
+            border: 1px solid var(--ocean-blue);
+            cursor: help;
+        }
+
+        .favorites-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            padding: 20px;
+        }
+        .fav-card {
+            background: rgba(255, 255, 255, 0.7);
+            padding:
+            
